@@ -16,7 +16,7 @@ export function Experience() {
             from intern to product work.
           </>
         }
-        desc="Current React.js and React Native development at Appic Sol, after MERN internship work and a freelance ERP build."
+        desc="Current Software Engineer and React Native work at Appic Sol, after MERN internship work and a freelance ERP build."
       />
       <Stagger className="timeline">
         {experience.map((job) => (

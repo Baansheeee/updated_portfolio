@@ -83,7 +83,7 @@ export function Home() {
             <img src={profile.photo} alt="Portrait of Shayan Ahmed" />
             <div className="portrait-caption">
               <strong>Shayan Ahmed</strong>
-              <span>React.js · React Native · MERN</span>
+              <span>Software Engineer · React Native · MERN</span>
             </div>
           </div>
           <div className="float-chip chip-a">Appic Sol · 2026</div>
@@ -110,7 +110,7 @@ export function Home() {
           {stats.map((stat, index) => (
             <Reveal className="stat" delay={index * 0.08} key={stat.label}>
               <strong>
-                <CountUp value={stat.value} decimals={stat.decimals} />
+                <CountUp className="stat-value" value={stat.value} decimals={stat.decimals} />
                 {stat.suffix}
               </strong>
               <span>{stat.label}</span>

@@ -16,7 +16,7 @@ export function About() {
             across web and mobile.
           </>
         }
-        desc="Computer Science graduate from COMSATS University Islamabad, currently building React.js and React Native products at Appic Sol."
+        desc="Computer Science graduate from COMSATS University Islamabad, currently building products as a Software Engineer and React Native developer at Appic Sol."
       />
       <div className="about-grid">
         <Reveal className="panel about-photo">

@@ -1,6 +1,6 @@
 # Shayan Ahmed — Portfolio
 
-React.js, React Native and MERN stack portfolio built with Next.js, TypeScript and Motion.
+Software Engineer, React Native and MERN stack portfolio built with Next.js, TypeScript and Motion.
 
 ## Run locally
 
@@ -19,6 +19,6 @@ The static site is exported to `out/`.
 
 ## Content sources
 
-- CV: `My-CV.pdf` and `public/cv/Shayan-Ahmed-CV.pdf`
+- CV: `public/cv/My-CV.pdf`
 - Portrait: `public/images/me.jpg`
 - Project images: Letterly, AWSOME, Step & Style

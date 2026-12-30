@@ -2,16 +2,16 @@ export const profile = {
   name: 'Shayan Ahmed',
   firstName: 'Shayan',
   lastName: 'Ahmed',
-  title: 'React.js & React Native Developer',
+  title: 'Software Engineer & React Native Developer',
   subtitle: 'MERN Stack Developer',
   location: 'Islamabad, Pakistan',
   email: 'shayanahmed675432@gmail.com',
   linkedin: 'https://www.linkedin.com/in/shayan-ahmed-30173b325',
-  cv: '/cv/Shayan-Ahmed-CV.pdf',
+  cv: '/cv/My-CV.pdf',
   photo: '/images/me.jpg',
   summary:
-    'Computer Science graduate and React.js / React Native developer at Appic Sol, with hands-on experience building web and mobile applications across the MERN stack, Next.js and Flutter. I built the scheduling and Zoom-integrated Meeting Portal for Letterly, and have delivered ERP, e-commerce, hotel management and AI-powered cloud projects.',
-  roles: ['React.js Developer', 'React Native Developer', 'MERN Stack Developer', 'Next.js Engineer'],
+    'Computer Science graduate and Software Engineer / React Native developer at Appic Sol, with hands-on experience building web and mobile applications across the MERN stack, Next.js and Flutter. I built the scheduling and Zoom-integrated Meeting Portal for Letterly, and have delivered ERP, e-commerce, hotel management and AI-powered cloud projects.',
+  roles: ['Software Engineer', 'React Native Developer', 'MERN Stack Developer', 'Next.js Engineer'],
 };
 
 export const nav = [
@@ -152,7 +152,7 @@ export const projects: Project[] = [
 export const experience = [
   {
     period: 'July 2026 — Present',
-    role: 'React.js & React Native Developer',
+    role: 'Software Engineer & React Native Developer',
     company: 'Appic Sol',
     type: 'Full-time',
     points: [

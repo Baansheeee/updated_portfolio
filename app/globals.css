@@ -16,6 +16,7 @@
   --shadow: 0 24px 80px rgba(0, 0, 0, 0.38);
   --font-display: "Syne", sans-serif;
   --font-sans: "Outfit", sans-serif;
+  --font-stats: "Bebas Neue", sans-serif;
 }
 
 * { box-sizing: border-box; }
@@ -396,12 +397,31 @@ p { color: var(--muted); }
 }
 .stat strong {
   display: block;
-  font-family: var(--font-display), sans-serif;
-  font-size: 40px;
-  letter-spacing: -0.05em;
-  color: var(--gold-2);
+  margin-bottom: 8px;
+  font-family: var(--font-stats), sans-serif;
+  font-size: 64px;
+  font-weight: 400;
+  letter-spacing: 0.06em;
+  line-height: 1;
 }
-.stat span { color: var(--muted); font-size: 13px; }
+.stat strong,
+.stat strong span,
+.stat .stat-value {
+  color: transparent;
+  -webkit-text-fill-color: transparent;
+  background: linear-gradient(180deg, #f8e7b8 0%, #e2b15a 52%, #d4a24a 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+}
+.stat strong span,
+.stat .stat-value {
+  font-family: var(--font-stats), sans-serif;
+  font-size: 64px;
+  font-weight: 400;
+  letter-spacing: 0.06em;
+  line-height: 1;
+}
+.stat > span { color: var(--muted); font-size: 13px; }
 
 .work-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; }
 .work-grid.featured { grid-template-columns: 1.2fr 0.8fr; }
