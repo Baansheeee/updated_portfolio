@@ -9,6 +9,7 @@ export const profile = {
   linkedin: 'https://www.linkedin.com/in/shayan-ahmed-30173b325',
   cv: '/cv/My-CV.pdf',
   photo: '/images/me.jpg',
+  aboutPhoto: '/images/me-cutout.png',
   summary:
     'Computer Science graduate and Software Engineer / React Native developer at Appic Sol, with hands-on experience building web and mobile applications across the MERN stack, Next.js and Flutter. I built the scheduling and Zoom-integrated Meeting Portal for Letterly, and have delivered ERP, e-commerce, hotel management and AI-powered cloud projects.',
   roles: ['Software Engineer', 'React Native Developer', 'MERN Stack Developer', 'Next.js Engineer'],
